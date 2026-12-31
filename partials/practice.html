@@ -1,194 +1,175 @@
-      <div id="practice" class="tab-pane space-y-6">
-        <div class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 shadow-sm">
-          
-          <div class="border-b border-slate-100 pb-5 mb-8 text-center">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0] mb-2">
-              Chuyển Hóa Nhận Thức Thành Hành Động
-            </span>
-            <h2 class="font-serif font-bold text-2xl text-slate-800">GÓC BÀI TẬP THỰC HÀNH & TỰ CHỮA LÀNH</h2>
-            <p class="text-slate-500 text-sm max-w-xl mx-auto mt-1">Dành riêng cho Đặng Huyền Phương rèn luyện hàng ngày</p>
-          </div>
+<div id="practice" class="tab-pane space-y-6">
+  <div class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 shadow-sm">
+    
+    <div class="border-b border-slate-100 pb-5 mb-8 text-center">
+      <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0] mb-2">
+        Chuyển Hóa Nhận Thức Thành Hành Động
+      </span>
+      <h2 class="font-serif font-bold text-2xl text-slate-800">GÓC BÀI TẬP THỰC HÀNH &amp; TỰ CHỮA LÀNH</h2>
+      <p class="text-slate-500 text-sm max-w-xl mx-auto mt-1">Dành riêng cho Đặng Huyền Phương rèn luyện hàng ngày</p>
+    </div>
 
-          <!-- THỰC HÀNH PHIÊN 4 (MỚI) -->
-          <div class="bg-gradient-to-br from-sky-50 to-amber-50/40 border-2 border-[#1992b0]/30 rounded-2xl p-6 mb-8 space-y-4">
-            <div class="flex items-center justify-between flex-wrap gap-2">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-[#1992b0] text-white">
-                Trọng Tâm Phiên 4 · Mới Nhất
-              </span>
-              <span id="p4-save-status" class="text-xs text-emerald-600 font-semibold italic">✓ Tự động lưu trên thiết bị</span>
-            </div>
-            <h3 class="font-serif font-bold text-lg text-slate-800">Nhật Ký Chấp Nhận Cô Đơn & Thiết Lập Mục Tiêu Bình An</h3>
-            <p class="text-slate-600 text-sm">
-              Khi cảm giác trống trải hoặc thôi thúc mở app tìm người trò chuyện xuất hiện, hãy ở lại 10 phút, thở đều 4-4-4-4 và viết vài dòng trò chuyện với chính mình:
-            </p>
-            <div class="space-y-3">
-              <div>
-                <label class="block text-xs font-bold text-slate-700 mb-1">1. Hôm nay khi thấy cô đơn, em đã tự nói với mình điều gì để vỗ về?</label>
-                <textarea id="p4_solitude" oninput="saveP4Journal()" rows="3" placeholder="Ví dụ: Phương ơi, mình biết em đang thèm được yêu thương. Tối nay mình tự pha trà ấm và ôm lấy mình nhé..." class="w-full rounded-xl border border-slate-200 p-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1992b0]"></textarea>
-              </div>
-              <div>
-                <label class="block text-xs font-bold text-slate-700 mb-1">2. Một điều em cho phép bản thân "được sai" hôm nay:</label>
-                <input id="p4_allow_mistake" oninput="saveP4Journal()" type="text" placeholder="Ví dụ: Mình được phép sai ở tuổi 21 để học hỏi, không cần hoàn hảo..." class="w-full rounded-xl border border-slate-200 p-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1992b0]">
-              </div>
-              <div>
-                <label class="block text-xs font-bold text-slate-700 mb-1">3. Mục tiêu cuộc đời mới xuất phát từ bình an, hạnh phúc & thư thái:</label>
-                <textarea id="p4_life_goals" oninput="saveP4Journal()" rows="3" placeholder="Viết 1-3 mục tiêu thuộc về chính em (không phải để chứng minh cho ai)..." class="w-full rounded-xl border border-slate-200 p-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#ff9500]"></textarea>
-              </div>
-            </div>
-          </div>
-
-          <!-- Checklist Bài 1 -->
-          <div class="bg-slate-50 border border-slate-200 rounded-xl p-6 mb-8">
-            <div class="flex items-center justify-between mb-3">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0]">
-                Bài Tập 1 Hàng Ngày
-              </span>
-              <span id="save-status" class="text-xs text-emerald-600 font-semibold italic">✓ Tự động lưu trên thiết bị</span>
-            </div>
-            <h3 class="font-serif font-bold text-lg text-slate-800 mb-1">Ghi Nhận Bản Thân (Self-Acknowledgment)</h3>
-            <p class="text-slate-600 text-sm mb-4">Dành 2 khoảnh khắc tĩnh lặng mỗi ngày (trưa và tối). Nhấp vào để đánh dấu những điều em đã làm được:</p>
-
-            <div class="bg-white rounded-xl border border-slate-200 p-4 space-y-3">
-              <label class="flex items-center gap-3 cursor-pointer text-sm">
-                <input type="checkbox" id="chk1" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
-                <span>Trưa nay tôi đã ăn một bữa cơm ngon miệng và uống đủ nước.</span>
-              </label>
-              <label class="flex items-center gap-3 cursor-pointer text-sm">
-                <input type="checkbox" id="chk2" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
-                <span>Tôi đã hoàn thành xong một việc cần làm mà không trì hoãn.</span>
-              </label>
-              <label class="flex items-center gap-3 cursor-pointer text-sm">
-                <input type="checkbox" id="chk3" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
-                <span>Tôi đã dừng lại nhận diện cảm xúc và nhu cầu thật của mình.</span>
-              </label>
-              <label class="flex items-center gap-3 cursor-pointer text-sm">
-                <input type="checkbox" id="chk4" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
-                <span>Tôi đã giữ một ranh giới hoặc nói “không” khi cần thiết.</span>
-              </label>
-              <label class="flex items-center gap-3 cursor-pointer text-sm">
-                <input type="checkbox" id="chk5" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
-                <span>Tôi đã cho phép bản thân nghỉ ngơi 15 phút mà không cảm thấy tội lỗi.</span>
-              </label>
-              <label class="flex items-center gap-3 cursor-pointer text-sm">
-                <input type="checkbox" id="chk6" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
-                <span>Hành động cơ thể: Mỉm cười, tự vỗ nhẹ vào vai và cảm ơn chính mình.</span>
-              </label>
-            </div>
-          </div>
-
-          <!-- Bài 2: Lắng nghe chánh niệm -->
-          <div class="bg-white border border-slate-200 rounded-xl p-6 mb-8 shadow-sm">
-            <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-amber-100 text-[#ff9500] mb-3 inline-block">
-              Bài Tập 2 Giao Tiếp
-            </span>
-            <h3 class="font-serif font-bold text-lg text-slate-800 mb-1">Lắng Nghe Chánh Niệm Trong Giao Tiếp (Mindful Listening)</h3>
-            <p class="text-slate-600 text-sm mb-4">Khi trò chuyện với bạn bè: buông bỏ thói quen đưa ra giải pháp hoặc chứng minh sự hiểu biết.</p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-sm">
-              <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                <div class="font-bold text-[#1992b0] mb-1">Bước 1: Nhận diện</div>
-                <p class="text-slate-600 text-xs leading-relaxed">Khi ý nghĩ "mình phải phân tích/chứng minh" trỗi dậy &rarr; Mỉm cười nhận diện.</p>
-              </div>
-              <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                <div class="font-bold text-[#ff9500] mb-1">Bước 2: Khoảng dừng</div>
-                <p class="text-slate-600 text-xs leading-relaxed">Thở chậm, im lặng và hướng trọn vẹn sự chú ý vào ánh mắt, cảm xúc đối phương.</p>
-              </div>
-              <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                <div class="font-bold text-emerald-600 mb-1">Bước 3: Thấu cảm</div>
-                <p class="text-slate-600 text-xs leading-relaxed">Nói lời thấu cảm: "Nghe bạn kể mình thấy chuyện này không dễ dàng chút nào".</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Bài 3: 4 Thẻ Affirmation The Shadow -->
-          <div>
-            <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-rose-100 text-rose-600 mb-3 inline-block">
-              Bài Tập 3 Chuyên Sâu
-            </span>
-            <h3 class="font-serif font-bold text-lg text-slate-800 mb-1">Nhật Ký The Shadow – Bảng Tự Vấn & Khẳng Định Giải Thoát</h3>
-            <p class="text-slate-600 text-sm mb-4">4 lời khẳng định chữa lành tương ứng với từng từ khóa con gián:</p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <!-- Card 1 -->
-              <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
-                <div>
-                  <div class="font-bold text-rose-600 text-sm mb-1">1. Kinh tởm / Gớm ghiếc</div>
-                  <p class="text-xs text-slate-600 mb-3">Tự phán xét ham muốn tình dục, BDSM hay tổn thương năm 19 tuổi?</p>
-                </div>
-                <div class="bg-emerald-50 border-l-3 border-emerald-500 p-3 rounded-r-lg text-xs italic text-emerald-900">
-                  "Cơ thể và mọi rung cảm bản năng của em hoàn toàn trong sạch. Em trân trọng mọi cảm xúc mà không còn tự sỉ vả."
-                </div>
-              </div>
-
-              <!-- Card 2 -->
-              <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
-                <div>
-                  <div class="font-bold text-rose-600 text-sm mb-1">2. Thấp hèn</div>
-                  <p class="text-xs text-slate-600 mb-3">Sợ mình thấp hèn vì nghèo khó tuổi thơ nên phải gồng mình làm thủ khoa?</p>
-                </div>
-                <div class="bg-emerald-50 border-l-3 border-emerald-500 p-3 rounded-r-lg text-xs italic text-emerald-900">
-                  "Em sinh ra đã có giá trị trọn vẹn. Em tôn vinh đóa hoa dại và giải phóng bản thân khỏi áp lực phải chứng minh."
-                </div>
-              </div>
-
-              <!-- Card 4: Phiên 3 Mới -->
-          <div class="bg-gradient-to-b from-white to-sunny-light/30 rounded-2xl border-2 border-[#1992b0]/40 p-6 flex flex-col justify-between shadow-md hover:shadow-lg transition-all relative overflow-hidden">
-            <div class="absolute top-0 right-0 bg-[#ff9500] text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider">
-              Mới Nhất
-            </div>
-            <div>
-              <span class="inline-block px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0] mb-3">
-                Phiên 3 · Thư & Checklist
-              </span>
-              <h3 class="font-serif font-bold text-lg text-slate-800 mb-2">Thư Sau Phiên 3</h3>
-              <p class="text-slate-600 text-sm leading-relaxed mb-4">
-                Hòa giải Cái bóng, khẳng định thế mạnh Master Sales qua tâm lý học và hệ thống Checklist thói quen vi mô giảm lo âu.
-              </p>
-            </div>
-            <button onclick="switchTab('letter3')" class="inline-flex items-center text-sm font-bold text-[#1992b0] hover:text-sunny-dark">
-              Đọc thư & làm bài tập &rarr;
-            </button>
-          </div>
-
-          <!-- Card 3 -->
-              <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
-                <div>
-                  <div class="font-bold text-rose-600 text-sm mb-1">3. Chui rúc</div>
-                  <p class="text-xs text-slate-600 mb-3">Ký ức trốn nợ năm xưa đã giúp em bảo toàn tính mạng và ước mơ ra sao?</p>
-                </div>
-                <div class="bg-emerald-50 border-l-3 border-emerald-500 p-3 rounded-r-lg text-xs italic text-emerald-900">
-                  "Em tri ân sự nhẫn nại đã cứu sống em qua giông bão. Giờ đây em hoàn toàn an toàn và tự do bước đi dưới ánh sáng."
-                </div>
-              </div>
-
-              <!-- Card 4 -->
-              <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
-                <div>
-                  <div class="font-bold text-rose-600 text-sm mb-1">4. Dơ bẩn / Hôi hám</div>
-                  <p class="text-xs text-slate-600 mb-3">Vết thương bị vu khống danh dự hay bị lạm dụng có phải lỗi của em?</p>
-                </div>
-                <div class="bg-emerald-50 border-l-3 border-emerald-500 p-3 rounded-r-lg text-xs italic text-emerald-900">
-                  "Sự nhơ nhuốc thuộc về kẻ gây hại, sự trong sạch thuộc về em. Tâm hồn em luôn tinh khôi và đáng được yêu thương."
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Next Step Navigation Card -->
-          <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 no-print bg-purple-50/60 -mx-8 -mb-8 sm:-mx-10 sm:-mb-10 p-6 sm:p-8 rounded-b-2xl">
-            <button onclick="switchTab('letter4')" class="inline-flex h-11 items-center justify-center rounded-full bg-white hover:bg-slate-100 px-5 text-xs font-bold text-slate-600 border border-slate-200 transition-colors flex-shrink-0 w-full sm:w-auto">
-              &larr; Thư Sau Phiên 4
-            </button>
-            <div class="text-center sm:text-right">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-purple-600">Lộ Trình Tiếp Theo</span>
-              <div class="font-serif font-bold text-base text-slate-800">3 Mục Tiêu Trọng Tâm Cho Phiên 5</div>
-              <p class="text-xs text-slate-500">Chấp nhận cô đơn lành mạnh, quyền được sai & bản đồ mục tiêu bình an.</p>
-            </div>
-            <button onclick="switchTab('session5')" class="relative inline-flex h-11 items-center justify-center rounded-full bg-purple-700 hover:bg-purple-800 px-6 text-sm font-bold text-white transition-all shadow-md shadow-purple-700/20 flex-shrink-0 group w-full sm:w-auto">
-              <span>Xem Mục Tiêu Phiên 5</span>
-              <svg class="w-4 h-4 ml-2 transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-            </button>
-          </div>
-
+    <!-- THỰC HÀNH PHIÊN 4 & CHÀO 2027 -->
+    <div class="bg-sunny-light/40 border border-[#1992b0]/30 rounded-2xl p-6 mb-8 space-y-4">
+      <div class="flex items-center justify-between flex-wrap gap-2">
+        <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-[#1992b0] text-white">
+          Nhật Ký Thực Hành
+        </span>
+        <span id="p4-save-status" class="text-xs text-[#0e5567] font-semibold italic">✓ Tự động lưu trên thiết bị</span>
+      </div>
+      <h3 class="font-serif font-bold text-lg text-slate-800">Nhật Ký Chấp Nhận Cô Đơn &amp; Thiết Lập Mục Tiêu Bình An</h3>
+      <p class="text-slate-600 text-sm text-justify">
+        Khi cảm giác trống trải hoặc thôi thúc tìm về thói quen cũ xuất hiện, hãy ở lại 10 phút, thở đều và viết vài dòng trò chuyện với chính mình:
+      </p>
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">1. Hôm nay khi thấy cô đơn, em đã tự nói với mình điều gì để vỗ về?</label>
+          <textarea id="p4_solitude" oninput="saveP4Journal()" rows="3" placeholder="Ví dụ: Phương ơi, mình biết em đang thèm được yêu thương. Tối nay mình tự pha trà ấm và ôm lấy mình nhé..." class="w-full rounded-xl border border-slate-200 p-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1992b0]"></textarea>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">2. Một điều em cho phép bản thân "được sai" hôm nay:</label>
+          <input id="p4_allow_mistake" oninput="saveP4Journal()" type="text" placeholder="Ví dụ: Mình được phép sai ở tuổi 21 để học hỏi, không cần hoàn hảo..." class="w-full rounded-xl border border-slate-200 p-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1992b0]">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">3. Mục tiêu cuộc đời mới xuất phát từ bình an, hạnh phúc &amp; thư thái:</label>
+          <textarea id="p4_life_goals" oninput="saveP4Journal()" rows="3" placeholder="Viết 1-3 mục tiêu thuộc về chính em (không phải để chứng minh cho ai)..." class="w-full rounded-xl border border-slate-200 p-3 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#1992b0]"></textarea>
         </div>
       </div>
+    </div>
+
+    <!-- Checklist Bài 1 -->
+    <div class="bg-slate-50 border border-slate-200 rounded-xl p-6 mb-8">
+      <div class="flex items-center justify-between mb-3">
+        <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0]">
+          Bài Tập 1 Hàng Ngày
+        </span>
+        <span id="save-status" class="text-xs text-[#0e5567] font-semibold italic">✓ Tự động lưu trên thiết bị</span>
+      </div>
+      <h3 class="font-serif font-bold text-lg text-slate-800 mb-1">Ghi Nhận Bản Thân (Self-Acknowledgment)</h3>
+      <p class="text-slate-600 text-sm mb-4">Dành 2 khoảnh khắc tĩnh lặng mỗi ngày (trưa và tối). Nhấp vào để đánh dấu những điều em đã làm được:</p>
+
+      <div class="bg-white rounded-xl border border-slate-200 p-4 space-y-3">
+        <label class="flex items-center gap-3 cursor-pointer text-sm">
+          <input type="checkbox" id="chk1" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
+          <span>Trưa nay tôi đã ăn một bữa cơm ngon miệng và uống đủ nước.</span>
+        </label>
+        <label class="flex items-center gap-3 cursor-pointer text-sm">
+          <input type="checkbox" id="chk2" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
+          <span>Tôi đã hoàn thành xong một việc cần làm mà không trì hoãn.</span>
+        </label>
+        <label class="flex items-center gap-3 cursor-pointer text-sm">
+          <input type="checkbox" id="chk3" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
+          <span>Tôi đã dừng lại nhận diện cảm xúc và nhu cầu thật của mình.</span>
+        </label>
+        <label class="flex items-center gap-3 cursor-pointer text-sm">
+          <input type="checkbox" id="chk4" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
+          <span>Tôi đã giữ một ranh giới hoặc nói “không” khi cần thiết.</span>
+        </label>
+        <label class="flex items-center gap-3 cursor-pointer text-sm">
+          <input type="checkbox" id="chk5" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
+          <span>Tôi đã cho phép bản thân nghỉ ngơi 15 phút mà không cảm thấy tội lỗi.</span>
+        </label>
+        <label class="flex items-center gap-3 cursor-pointer text-sm">
+          <input type="checkbox" id="chk6" onchange="saveChecklist()" class="w-5 h-5 rounded text-[#1992b0] focus:ring-[#1992b0]">
+          <span>Hành động cơ thể: Mỉm cười, tự vỗ nhẹ vào vai và cảm ơn chính mình.</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Bài 2: Lắng nghe chánh niệm -->
+    <div class="bg-white border border-slate-200 rounded-xl p-6 mb-8">
+      <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0] mb-3 inline-block">
+        Bài Tập 2 Giao Tiếp
+      </span>
+      <h3 class="font-serif font-bold text-lg text-slate-800 mb-1">Lắng Nghe Chánh Niệm Trong Giao Tiếp (Mindful Listening)</h3>
+      <p class="text-slate-600 text-sm mb-4">Khi trò chuyện với bạn bè: buông bỏ thói quen đưa ra giải pháp hoặc chứng minh sự hiểu biết.</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-sm">
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+          <div class="font-bold text-[#0e5567] mb-1">Bước 1: Nhận diện</div>
+          <p class="text-slate-600 text-xs leading-relaxed">Khi ý nghĩ "mình phải phân tích/chứng minh" trỗi dậy &rarr; Mỉm cười nhận diện.</p>
+        </div>
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+          <div class="font-bold text-[#1992b0] mb-1">Bước 2: Khoảng dừng</div>
+          <p class="text-slate-600 text-xs leading-relaxed">Thở chậm, im lặng và hướng trọn vẹn sự chú ý vào ánh mắt, cảm xúc đối phương.</p>
+        </div>
+        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+          <div class="font-bold text-[#0e5567] mb-1">Bước 3: Thấu cảm</div>
+          <p class="text-slate-600 text-xs leading-relaxed">Nói lời thấu cảm: "Nghe bạn kể mình thấy chuyện này không dễ dàng chút nào".</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bài 3: 4 Thẻ Affirmation The Shadow -->
+    <div>
+      <span class="px-2.5 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0] mb-3 inline-block">
+        Bài Tập 3 Chuyên Sâu
+      </span>
+      <h3 class="font-serif font-bold text-lg text-slate-800 mb-1">Nhật Ký The Shadow – Bảng Tự Vấn &amp; Khẳng Định Giải Thoát</h3>
+      <p class="text-slate-600 text-sm mb-4">4 lời khẳng định chữa lành tương ứng với từng từ khóa con gián:</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- Card 1 -->
+        <div class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="font-bold text-[#0e5567] text-sm mb-1">1. Kinh tởm / Gớm ghiếc</div>
+            <p class="text-xs text-slate-600 mb-3">Tự phán xét ham muốn tình dục, BDSM hay tổn thương năm 19 tuổi?</p>
+          </div>
+          <div class="bg-sunny-light/50 border-l-2 border-[#1992b0] p-3 rounded-r-lg text-xs italic text-slate-700">
+            "Cơ thể và mọi rung cảm bản năng của em hoàn toàn trong sạch. Em trân trọng mọi cảm xúc mà không còn tự sỉ vả."
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="font-bold text-[#0e5567] text-sm mb-1">2. Thấp hèn</div>
+            <p class="text-xs text-slate-600 mb-3">Sợ mình thấp hèn vì nghèo khó tuổi thơ nên phải gồng mình làm thủ khoa?</p>
+          </div>
+          <div class="bg-sunny-light/50 border-l-2 border-[#1992b0] p-3 rounded-r-lg text-xs italic text-slate-700">
+            "Em sinh ra đã có giá trị trọn vẹn. Em tôn vinh đóa hoa dại và giải phóng bản thân khỏi áp lực phải chứng minh."
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="font-bold text-[#0e5567] text-sm mb-1">3. Chui rúc</div>
+            <p class="text-xs text-slate-600 mb-3">Ký ức trốn nợ năm xưa đã giúp em bảo toàn tính mạng và ước mơ ra sao?</p>
+          </div>
+          <div class="bg-sunny-light/50 border-l-2 border-[#1992b0] p-3 rounded-r-lg text-xs italic text-slate-700">
+            "Em tri ân sự nhẫn nại đã cứu sống em qua giông bão. Giờ đây em hoàn toàn an toàn và tự do bước đi dưới ánh sáng."
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="font-bold text-[#0e5567] text-sm mb-1">4. Dơ bẩn / Hôi hám</div>
+            <p class="text-xs text-slate-600 mb-3">Vết thương bị vu khống danh dự hay bị lạm dụng có phải lỗi của em?</p>
+          </div>
+          <div class="bg-sunny-light/50 border-l-2 border-[#1992b0] p-3 rounded-r-lg text-xs italic text-slate-700">
+            "Sự nhơ nhuốc thuộc về kẻ gây hại, sự trong sạch thuộc về em. Tâm hồn em luôn tinh khôi và đáng được yêu thương."
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Next Step Navigation Card -->
+    <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 no-print bg-slate-50 -mx-8 -mb-8 sm:-mx-10 sm:-mb-10 p-6 sm:p-8 rounded-b-2xl">
+      <button onclick="switchTab('letter5')" class="inline-flex h-11 items-center justify-center rounded-full bg-white hover:bg-slate-100 px-5 text-xs font-bold text-slate-600 border border-slate-200 transition-colors flex-shrink-0 w-full sm:w-auto">
+        &larr; Quay lại Thư 31/12
+      </button>
+      <div class="text-center sm:text-right">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-[#1992b0]">Lộ Trình Tiếp Theo</span>
+        <div class="font-serif font-bold text-base text-slate-800">3 Mục Tiêu Trọng Tâm Cho Phiên 5</div>
+        <p class="text-xs text-slate-500">Chấp nhận cô đơn lành mạnh, quyền được sai &amp; bản đồ mục tiêu bình an.</p>
+      </div>
+      <button onclick="switchTab('session5')" class="relative inline-flex h-11 items-center justify-center rounded-full bg-[#1992b0] hover:bg-sunny-dark px-6 text-sm font-bold text-white transition-all shadow-sm flex-shrink-0 group w-full sm:w-auto">
+        <span>Xem Mục Tiêu Phiên 5</span>
+        <svg class="w-4 h-4 ml-2 transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+      </button>
+    </div>
+
+  </div>
+</div>
