@@ -38,10 +38,18 @@ const SESSIONS_CONFIG = [
   },
   {
     id: 'letter4',
-    shortLabel: '5. Thư Sau Phiên 4 (Mới)',
-    badge: 'Phiên 4 · Mới Nhất',
+    shortLabel: '5. Thư Sau Phiên 4',
+    badge: 'Phiên 4 · Chuyển Hóa',
     title: 'Thư Sau Phiên 4',
     summary: 'Ghi nhận thành tựu đối tác tiềm năng, lắng nghe bình an, chấp nhận cô đơn & quyền được sai.',
+    accent: 'teal',
+  },
+  {
+    id: 'letter5',
+    shortLabel: '6. Thư Cuối Năm 31/12 (Mới)',
+    badge: '31/12/2026 · Mới Nhất',
+    title: 'Thư Cuối Năm 2026',
+    summary: 'Hồi đáp thư cuối năm, khen ngợi bản thảo Gã trọc đầu & LinkedIn, 3 bài tập chào năm 2027.',
     accent: 'teal',
     isLatest: true,
   },
@@ -344,7 +352,30 @@ function loadP4Journal() {
   } catch (e) {}
 }
 
+// --- PASSWORD GATE (huyenphuong2027) ---
+function unlockArchive(e) {
+  if (e) e.preventDefault();
+  const input = document.getElementById('auth-password');
+  const errorBox = document.getElementById('auth-error');
+  const gate = document.getElementById('auth-gate');
+  if (!input || !gate) return;
+
+  if (input.value.trim() === 'huyenphuong2027') {
+    sessionStorage.setItem('hp_auth_2027', 'true');
+    gate.classList.add('hidden');
+    if (errorBox) errorBox.classList.add('hidden');
+  } else {
+    if (errorBox) errorBox.classList.remove('hidden');
+    input.value = '';
+    input.focus();
+  }
+}
+
 window.addEventListener('DOMContentLoaded', () => {
+  if (sessionStorage.getItem('hp_auth_2027') === 'true') {
+    const gate = document.getElementById('auth-gate');
+    if (gate) gate.classList.add('hidden');
+  }
   renderDynamicNavigation();
   const latest = getLatestSession();
   const hashId = window.location.hash ? window.location.hash.substring(1) : '';

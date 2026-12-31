@@ -84,6 +84,50 @@
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
 
+  <!-- PASSWORD GATE OVERLAY (huyenphuong2027) -->
+  <div id="auth-gate" class="fixed inset-0 z-[100] bg-slate-900/60 backdrop-blur-md flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-3xl max-w-md w-full p-8 sm:p-10 shadow-2xl border border-slate-200/80 text-center space-y-6">
+      <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-tr from-[#1992b0] to-[#ff9500] flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-sunny-teal/30">
+        SC
+      </div>
+      <div class="space-y-2">
+        <span class="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-sunny-light text-[#1992b0]">
+          Không Gian Riêng Tư · SunnyCare
+        </span>
+        <h2 class="font-serif font-bold text-2xl text-slate-800">
+          KHO LƯU TRỮ HÀNH TRÌNH
+        </h2>
+        <p class="text-sm text-slate-500 leading-relaxed">
+          Chào Huyền Phương! Vui lòng nhập mật khẩu mới của năm 2027 để mở khóa bức thư cuối năm và không gian thực hành của riêng em.
+        </p>
+      </div>
+      <form id="auth-form" onsubmit="unlockArchive(event)" class="space-y-4">
+        <div class="relative">
+          <input
+            type="password"
+            id="auth-password"
+            placeholder="Nhập mật khẩu truy cập..."
+            autocomplete="off"
+            class="w-full px-4 py-3.5 rounded-xl border border-slate-300 text-slate-800 text-center font-semibold tracking-wide focus:outline-none focus:ring-2 focus:ring-[#1992b0] focus:border-[#1992b0] transition-all"
+            required
+          />
+        </div>
+        <div id="auth-error" class="hidden text-xs font-semibold text-rose-600 bg-rose-50 border border-rose-200 rounded-lg py-2 px-3">
+          Mật khẩu chưa chính xác. Em thử kiểm tra lại nhé!
+        </div>
+        <button
+          type="submit"
+          class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#1992b0] to-[#0e5567] hover:opacity-95 text-white font-bold text-sm shadow-lg shadow-sunny-teal/25 transition-all cursor-pointer"
+        >
+          Mở Khóa Thư Tín &rarr;
+        </button>
+      </form>
+      <p class="text-[11px] text-slate-400">
+        Bảo mật bởi Anh Trần Thiện · SunnyCare Archive
+      </p>
+    </div>
+  </div>
+
   <!-- FLOATING NAVBAR -->
   <div class="fixed top-4 inset-x-0 max-w-4xl mx-auto z-50 px-4 no-print pointer-events-none">
     <nav class="pointer-events-auto bg-white/85 backdrop-blur-md border border-slate-200/80 rounded-full shadow-lg shadow-slate-200/50 px-4 py-2 flex items-center justify-between gap-2">
@@ -100,8 +144,8 @@
         <button onclick="switchTab('home')" class="nav-pill px-3 py-1.5 rounded-full transition-all text-slate-600 hover:text-[#1992b0] hover:bg-slate-100" data-target="home">
           Trang Chủ
         </button>
-        <button onclick="switchTab('letter4')" class="nav-pill px-3 py-1.5 rounded-full transition-all text-[#1992b0] bg-sunny-light font-bold" data-target="letter4">
-          Phiên 4 (Mới)
+        <button onclick="switchTab('letter5')" class="nav-pill px-3 py-1.5 rounded-full transition-all text-[#1992b0] bg-sunny-light font-bold" data-target="letter5">
+          Thư 31/12 (Mới)
         </button>
         <select id="nav-letter-select" onchange="if(this.value) switchTab(this.value)" class="px-2.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold border border-slate-200 focus:outline-none cursor-pointer">
           <option value="">Chọn thư...</option>
@@ -214,8 +258,8 @@
               </p>
 
               <div class="mt-6 flex flex-wrap items-center justify-center gap-3.5">
-                <button onclick="switchTab('letter4')" class="relative inline-flex h-11 animate-shimmer items-center justify-center rounded-full border border-sunny-teal/30 bg-[linear-gradient(110deg,#1992b0,45%,#38bdf8,55%,#1992b0)] bg-[length:200%_100%] px-6 text-sm font-bold text-white transition-colors shadow-md shadow-sunny-teal/20">
-                  Đọc Thư Phiên 4 Mới Nhất &rarr;
+                <button onclick="switchTab('letter5')" class="relative inline-flex h-11 animate-shimmer items-center justify-center rounded-full border border-sunny-teal/30 bg-[linear-gradient(110deg,#1992b0,45%,#38bdf8,55%,#1992b0)] bg-[length:200%_100%] px-6 text-sm font-bold text-white transition-colors shadow-md shadow-sunny-teal/20">
+                  Đọc Thư Cuối Năm 31/12 &rarr;
                 </button>
                 <button onclick="switchTab('practice')" class="relative inline-flex h-11 overflow-hidden rounded-full p-[1.5px] focus:outline-none group">
                   <span class="animate-border-glow"></span>
