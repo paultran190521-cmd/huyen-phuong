@@ -15,6 +15,8 @@ Trên trang LinkedIn, anh rất thích cách em viết — rất tự nhiên, s�
 
 Trước khi năm cũ khép lại, anh muốn cùng em nhìn lại một chút — không phải để phân tích nặng nề, mà để em thấy rõ **em đã đi một quãng đường kỳ diệu đến nhường nào** kể từ những ngày đầu tiên hai anh em mình gặp nhau.
 
+> **Điều làm anh tự hào nhất khi nhìn lại toàn bộ hành trình vừa qua không nằm ở bất kỳ danh hiệu bên ngoài nào, mà là thành tựu vô cùng ấn tượng: em đã thực sự kết nối được với chính mình** — dám ngồi lại lắng nghe, thấu hiểu và bình an ở bên trong con người thật của mình.
+
 ---
 
 ### NHÌN LẠI HÀNH TRÌNH: NHỮNG BƯỚC CHUYỂN HÓA ĐÁNG KINH NGẠC CỦA EM

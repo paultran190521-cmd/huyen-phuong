@@ -140,21 +140,12 @@
         </span>
       </div>
 
-      <div class="flex items-center gap-1.5 text-xs sm:text-sm font-semibold">
-        <button onclick="switchTab('home')" class="nav-pill px-3 py-1.5 rounded-full transition-all text-slate-600 hover:text-[#1992b0] hover:bg-slate-100" data-target="home">
-          Trang Chủ
+      <div class="flex items-center gap-2 text-xs sm:text-sm font-semibold">
+        <button onclick="switchTab('letter5')" class="nav-pill whitespace-nowrap px-4 py-1.5 rounded-full transition-all text-[#1992b0] bg-sunny-light font-bold" data-target="letter5">
+          Thư Mới Nhất (31/12)
         </button>
-        <button onclick="switchTab('letter5')" class="nav-pill px-3 py-1.5 rounded-full transition-all text-[#1992b0] bg-sunny-light font-bold" data-target="letter5">
-          Thư 31/12 (Mới)
-        </button>
-        <select id="nav-letter-select" onchange="if(this.value) switchTab(this.value)" class="px-2.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold border border-slate-200 focus:outline-none cursor-pointer">
-          <option value="">Chọn thư...</option>
-        </select>
-        <button onclick="switchTab('practice')" class="nav-pill px-3 py-1.5 rounded-full transition-all text-slate-600 hover:text-[#1992b0] hover:bg-slate-100 hidden md:inline-block" data-target="practice">
+        <button onclick="switchTab('practice')" class="nav-pill whitespace-nowrap px-4 py-1.5 rounded-full transition-all text-slate-600 hover:text-[#1992b0] hover:bg-slate-100" data-target="practice">
           Thực Hành
-        </button>
-        <button onclick="switchTab('session5')" class="nav-pill px-3 py-1.5 rounded-full transition-all text-slate-600 hover:text-purple-600 hover:bg-purple-50 hidden md:inline-block" data-target="session5">
-          Kế Hoạch P5
         </button>
       </div>
     </nav>
